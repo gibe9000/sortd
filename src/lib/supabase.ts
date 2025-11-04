@@ -6,8 +6,8 @@ const supabaseAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
 export const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
 // Google OAuth configuration
-export const GOOGLE_CLIENT_ID = '415879627350-mshq7m3ugc4c5r7r0d1l3v9n5b0o9vhp.apps.googleusercontent.com';
-export const GOOGLE_REDIRECT_URI = window.location.origin + '/auth/callback';
+export const GOOGLE_CLIENT_ID = '4615993279551-gabe8rjq23g5vvfmuacaanjp78j88chb.apps.googleusercontent.com';
+export const GOOGLE_REDIRECT_URI ='/auhttps://zrjmoltwqvctbjqglepi.supabase.co/auth/v1/callbackth/callback';
 export const GOOGLE_SCOPES = [
   'https://www.googleapis.com/auth/gmail.labels',
   'https://www.googleapis.com/auth/gmail.readonly'
